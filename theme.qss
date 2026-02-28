@@ -1,0 +1,98 @@
+QWidget {
+    background-color: #111827;
+    color: #E5E7EB;
+    font-family: "Segoe UI";
+    font-size: 12px;
+}
+
+QMainWindow {
+    background-color: #111827;
+}
+
+QLineEdit, QSpinBox, QTextEdit, QTableWidget, QTabWidget::pane {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QPushButton {
+    background-color: #2563EB;
+    color: #F9FAFB;
+    border: 1px solid #1D4ED8;
+    border-radius: 6px;
+    padding: 7px 12px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton:disabled {
+    background-color: #374151;
+    color: #9CA3AF;
+    border: 1px solid #4B5563;
+}
+
+QProgressBar {
+    background-color: #1F2937;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    height: 12px;
+}
+
+QProgressBar::chunk {
+    background-color: #10B981;
+    border-radius: 6px;
+}
+
+QTabBar::tab {
+    background-color: #1F2937;
+    color: #D1D5DB;
+    border: 1px solid #374151;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    min-width: 120px;
+    padding: 8px 10px;
+    margin-right: 4px;
+}
+
+QTabBar::tab:selected {
+    background-color: #0F172A;
+    color: #F9FAFB;
+}
+
+QTableWidget {
+    gridline-color: #374151;
+    selection-background-color: #1D4ED8;
+    selection-color: #FFFFFF;
+}
+
+QHeaderView::section {
+    background-color: #0F172A;
+    color: #E5E7EB;
+    border: 1px solid #374151;
+    padding: 6px;
+    font-weight: 600;
+}
+
+QFrame#insightCard {
+    background-color: #1F2937;
+    border: 1px solid #374151;
+    border-radius: 10px;
+}
+
+QLabel#insightCardTitle {
+    color: #9CA3AF;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+QLabel#insightCardValue {
+    color: #F9FAFB;
+    font-size: 18px;
+    font-weight: 700;
+}
